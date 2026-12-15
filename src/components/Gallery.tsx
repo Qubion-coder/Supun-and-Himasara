@@ -26,7 +26,7 @@ export const Gallery: React.FC = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <p className="font-serif text-3xl sm:text-4xl mb-3 text-[#91763A] drop-shadow-sm" style={{ textShadow: "0 2px 10px rgba(255,255,255,0.9)" }}>Our Gallery</p>
+          <p className="font-serif text-3xl sm:text-4xl mb-3 text-[#9A5B65] drop-shadow-sm" style={{ textShadow: "0 2px 10px rgba(255,255,255,0.9)" }}>Our Gallery</p>
           <div className="flex items-center justify-center mb-6" aria-hidden="true">
             <svg className="w-full max-w-[220px] sm:max-w-sm md:max-w-md" viewBox="0 0 220 24" preserveAspectRatio="xMidYMid meet" fill="none">
               <line x1="0" y1="12" x2="86" y2="12" stroke="#A0A0A0" strokeWidth="0.75" strokeOpacity="0.55" />
@@ -39,7 +39,7 @@ export const Gallery: React.FC = () => {
               <line x1="134" y1="12" x2="220" y2="12" stroke="#A0A0A0" strokeWidth="0.75" strokeOpacity="0.55" />
             </svg>
           </div>
-          <h2 className="font-display text-4xl sm:text-5xl md:text-[3.5rem] font-bold italic text-[#91763A]" style={{ textShadow: "0 2px 10px rgba(255,255,255,0.9)" }}>
+          <h2 className="font-display text-4xl sm:text-5xl md:text-[3.5rem] font-bold italic text-[#9A5B65]" style={{ textShadow: "0 2px 10px rgba(255,255,255,0.9)" }}>
             Pre-Shoot Moments
           </h2>
         </motion.div>

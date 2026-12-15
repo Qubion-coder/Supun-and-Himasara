@@ -23,7 +23,7 @@ function LandingPage() {
   const [isMusicPlaying, setIsMusicPlaying] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  const weddingDate = new Date('2026-10-24T18:00:00');
+  const weddingDate = new Date('2027-03-17T08:30:00');
 
   const startMusic = () => {
     if (audioRef.current && !isMusicPlaying) {
@@ -75,7 +75,7 @@ function LandingPage() {
   };
 
   return (
-    <div className="relative min-h-screen font-sans selection:bg-[#A68846] selection:text-[#111111] overflow-x-hidden bg-transparent">
+    <div className="relative min-h-screen font-sans selection:bg-[#B76E79] selection:text-[#111111] overflow-x-hidden bg-transparent">
       {/* Global Background Video */}
       <video
         autoPlay
@@ -84,7 +84,7 @@ function LandingPage() {
         playsInline
         className="fixed top-0 left-0 w-screen h-screen object-cover -z-10"
       >
-        <source src="/Animation_circles_rotating_samah…_202608061757.mp4" type="video/mp4" />
+        <source src="/bg_rosegold.mp4" type="video/mp4" />
       </video>
 
       <FloatingPetals />
@@ -92,7 +92,7 @@ function LandingPage() {
       {/* Background Music */}
       <audio
         ref={audioRef}
-        src="/paulyudin-wedding-485932.mp3"
+        src="/wassak_wela.mp3"
         loop
       />
 
@@ -110,9 +110,9 @@ function LandingPage() {
             {/* Music Toggle Button */}
             <button
               onClick={toggleMusic}
-              className="fixed bottom-6 right-6 sm:bottom-8 sm:right-8 z-[60] w-12 h-12 sm:w-14 sm:h-14 bg-white/10 backdrop-blur-md border border-[#A68846]/30 rounded-full flex items-center justify-center text-[#A68846] hover:bg-[#A68846]/20 transition-all active:scale-90 shadow-lg group"
+              className="fixed bottom-6 right-6 sm:bottom-8 sm:right-8 z-[60] w-12 h-12 sm:w-14 sm:h-14 bg-white/10 backdrop-blur-md border border-[#B76E79]/30 rounded-full flex items-center justify-center text-[#B76E79] hover:bg-[#B76E79]/20 transition-all active:scale-90 shadow-lg group"
             >
-              <div className="absolute inset-0 rounded-full border border-[#A68846]/40 scale-110 group-hover:scale-125 transition-transform" />
+              <div className="absolute inset-0 rounded-full border border-[#B76E79]/40 scale-110 group-hover:scale-125 transition-transform" />
               {isMusicPlaying ? <Volume2 className="w-5 h-5 sm:w-6 sm:h-6" /> : <VolumeX className="w-5 h-5 sm:w-6 sm:h-6" />}
             </button>
 
@@ -121,8 +121,6 @@ function LandingPage() {
             <HeroContent />
 
             <Timeline />
-
-            <Gallery />
 
             <Countdown targetDate={weddingDate} />
 

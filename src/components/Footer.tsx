@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
           With Love, Until Then
         </h2>
         <p className="font-sans text-[11px] font-bold tracking-[0.35em] uppercase mb-7 text-gray-900/30">
-          24/10/2026
+          17/03/2027
         </p>
         
         <div>
@@ -44,7 +44,7 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="mt-12 text-xs font-sans text-gray-900/50 uppercase tracking-widest font-medium">
-          Organz by - <a href="https://fb.com/rositarohan" target="_blank" rel="noopener noreferrer" className="hover:text-[#A68846] transition-colors font-bold">ROSITAROHAN PHOTOGRAPHY</a>
+          Organz by - <a href="https://fb.com/rositarohan" target="_blank" rel="noopener noreferrer" className="hover:text-[#B76E79] transition-colors font-bold">ROSITAROHAN PHOTOGRAPHY</a>
         </div>
         
 

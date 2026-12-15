@@ -14,11 +14,11 @@ export const HeroContent: React.FC = () => {
     <section aria-label="Hero — Save the Date" className="relative min-h-[100dvh] w-full overflow-hidden flex items-center justify-center bg-[#111111]">
       <div className="absolute inset-0 w-full h-full">
         <picture className="w-full h-full block">
-          <source media="(max-width: 768px)" srcSet="/1.png" />
+          <source media="(max-width: 768px)" srcSet="/Rose Gold Lotus Embossed Border.png" />
           <img 
-            src="/1.png" 
+            src="/Rose Gold Lotus Embossed Border.png" 
             alt="Wedding Background" 
-            className="w-full h-full absolute inset-0 object-cover object-top" 
+            className="w-full h-full absolute inset-0 object-cover object-center" 
             loading="eager" 
             decoding="async" 
             fetchpriority="high" 
@@ -32,7 +32,7 @@ export const HeroContent: React.FC = () => {
         />
       </div>
       <motion.div 
-        className="relative z-10 w-full flex justify-end px-8 md:px-[15vw] lg:px-[20vw] pt-20"
+        className="relative z-10 w-full flex justify-end pr-6 sm:pr-[10vw] lg:pr-[15vw] pt-20"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.5, ease: "easeOut" }}
@@ -51,18 +51,18 @@ export const HeroContent: React.FC = () => {
               </span>
             </motion.div>
           )}
-          <span className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif tracking-[0.15em] text-[#A68846] uppercase drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
-            SUPUN
+          <span className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif tracking-[0.15em] text-[#B76E79] uppercase drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
+            HELINDU
           </span>
           <div className="flex items-center gap-3 opacity-90">
-            <div className="h-[1px] w-8 sm:w-16 bg-[#A68846]"></div>
-            <span className="text-2xl sm:text-4xl font-display italic text-[#A68846] lowercase tracking-widest px-2 drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
+            <div className="h-[1px] w-8 sm:w-16 bg-[#B76E79]"></div>
+            <span className="text-2xl sm:text-4xl font-display italic text-[#B76E79] lowercase tracking-widest px-2 drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
               and
             </span>
-            <div className="h-[1px] w-8 sm:w-16 bg-[#A68846]"></div>
+            <div className="h-[1px] w-8 sm:w-16 bg-[#B76E79]"></div>
           </div>
-          <span className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif tracking-[0.15em] text-[#A68846] uppercase drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
-            HIMASARA
+          <span className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif tracking-[0.15em] text-[#B76E79] uppercase drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
+            SANDUNI
           </span>
         </h1>
       </motion.div>
@@ -73,10 +73,10 @@ export const HeroContent: React.FC = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 1, duration: 1, repeat: Infinity, repeatType: "reverse" }}
       >
-        <div className="w-px h-7" style={{ background: "linear-gradient(180deg, transparent, rgba(184,148,42,0.5))" }} />
+        <div className="w-px h-7" style={{ background: "linear-gradient(180deg, transparent, rgba(194,130,138,0.5))" }} />
         <div>
           <svg width="14" height="8" viewBox="0 0 14 8" fill="none">
-            <path d="M1 1L7 7L13 1" stroke="#B8942A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" strokeOpacity="0.75" />
+            <path d="M1 1L7 7L13 1" stroke="#C2828A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" strokeOpacity="0.75" />
           </svg>
         </div>
       </motion.div>
