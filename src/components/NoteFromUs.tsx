@@ -46,15 +46,15 @@ export const NoteFromUs: React.FC = () => {
             </div>
             <p className="font-display font-bold italic leading-[1.4] px-2 text-center" style={{ fontSize: "clamp(1.2rem, 3.5vw, 1.8rem)", color: "rgba(154,91,101, 0.9)", marginTop: "-1rem" }}>
               <span className="block mt-4 mb-4 text-[#C2828A] uppercase tracking-wider font-sans text-sm md:text-base">
-                Mr. A.A.G. Abeywardena &amp; Late Mrs. Anoma Pitawala Abeywardena<br/>
+                Mr. P.G.R. Samaraweera &amp; Mrs. Indra Samaraweera<br/>
                 together with<br/>
-                Mr. P.G.R. Samaraweera &amp; Mrs. Indra Samaraweera
+                Mr. A.A.G. Abeywardena &amp; (Late) Mrs. Anoma Pitawala Abeywardena
               </span>
               <span className="uppercase tracking-wide font-sans text-xs md:text-sm leading-relaxed block mt-6 mb-6">
                 Request the honour of the presence of to celebrate the wedding of their children
               </span>
               <span className="font-serif text-3xl md:text-5xl text-[#C2828A] block my-6">
-                Helindu &amp; Sanduni
+                Sanduni &amp; Helindu
               </span>
               <span className="uppercase tracking-wide font-sans text-xs md:text-sm leading-relaxed block mt-6 text-[#C2828A]">
                 Join us as we celebrate love, laughter and the beginning of a beautiful journey together
@@ -69,7 +69,7 @@ export const NoteFromUs: React.FC = () => {
                 <div className="h-px w-12 sm:w-16" style={{ background: "linear-gradient(270deg, transparent, #A0A0A0cc)" }} />
               </div>
               <p className="font-serif text-2xl sm:text-3xl" style={{ color: "#C2828A" }}>
-                Helindu &amp; Sanduni
+                Sanduni &amp; Helindu
               </p>
             </div>
           </motion.div>

@@ -46,6 +46,10 @@ export const Footer: React.FC = () => {
         <div className="mt-12 text-xs font-sans text-gray-900/50 uppercase tracking-widest font-medium">
           Organz by - <a href="https://fb.com/rositarohan" target="_blank" rel="noopener noreferrer" className="hover:text-[#B76E79] transition-colors font-bold">ROSITAROHAN PHOTOGRAPHY</a>
         </div>
+        <p className="mt-3 text-xs font-sans tracking-wider text-[#7E4A52]">
+          Want a beautiful wedding website like this? Create yours with{' '}
+          <a href="https://wa.me/94707819074" target="_blank" rel="noopener noreferrer" className="font-bold text-[#9A5B65] underline underline-offset-2 hover:text-[#B76E79] transition-colors">invitemint</a>
+        </p>
         
 
       </div>

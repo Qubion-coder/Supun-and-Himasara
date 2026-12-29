@@ -3,8 +3,8 @@ import { motion } from 'motion/react';
 import { Heart, Music, Utensils, PartyPopper, Camera, Car, Pen } from 'lucide-react';
 
 const events = [
-  { time: '8:30 AM', title: 'Wedding Starts', icon: Heart },
-  { time: '9:15 AM', title: 'Poruwa Ceremony · Crown Lounge', icon: Pen },
+  { time: '8:30 AM', title: 'Ceremony Begins', icon: Heart },
+  { time: '9:15 AM', title: 'Poruwa Ceremony', icon: Pen },
   { time: '4:30 PM', title: 'Ceremony Concludes', icon: Car },
 ];
 

@@ -120,17 +120,13 @@ function LandingPage() {
 
             <HeroContent />
 
+            <NoteFromUs />
+
             <Timeline />
 
             <Countdown targetDate={weddingDate} />
 
             <Celebration />
-
-            <NoteFromUs />
-
-
-
-
 
             <RSVPForm />
 

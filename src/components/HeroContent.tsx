@@ -52,7 +52,7 @@ export const HeroContent: React.FC = () => {
             </motion.div>
           )}
           <span className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif tracking-[0.15em] text-[#B76E79] uppercase drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
-            HELINDU
+            SANDUNI
           </span>
           <div className="flex items-center gap-3 opacity-90">
             <div className="h-[1px] w-8 sm:w-16 bg-[#B76E79]"></div>
@@ -62,24 +62,31 @@ export const HeroContent: React.FC = () => {
             <div className="h-[1px] w-8 sm:w-16 bg-[#B76E79]"></div>
           </div>
           <span className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif tracking-[0.15em] text-[#B76E79] uppercase drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
-            SANDUNI
+            HELINDU
           </span>
         </h1>
       </motion.div>
-      <motion.div 
-        className="absolute bottom-7 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-1.5" 
-        aria-hidden="true"
-        initial={{ opacity: 0, y: -10 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 1, duration: 1, repeat: Infinity, repeatType: "reverse" }}
-      >
-        <div className="w-px h-7" style={{ background: "linear-gradient(180deg, transparent, rgba(194,130,138,0.5))" }} />
-        <div>
-          <svg width="14" height="8" viewBox="0 0 14 8" fill="none">
-            <path d="M1 1L7 7L13 1" stroke="#C2828A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" strokeOpacity="0.75" />
-          </svg>
-        </div>
-      </motion.div>
+      <div className="absolute bottom-7 inset-x-0 z-10 flex justify-center">
+        <motion.button
+          type="button"
+          onClick={() => document.getElementById('note')?.scrollIntoView({ behavior: 'smooth' })}
+          className="flex flex-col items-center gap-2 px-4 py-2 cursor-pointer text-[#9A5B65]"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1, duration: 1 }}
+        >
+          <span className="font-sans text-xs sm:text-sm font-bold uppercase tracking-[0.3em] pl-[0.3em]" style={{ textShadow: "0 0 12px rgba(255,255,255,1), 0 0 6px rgba(255,255,255,0.9)" }}>
+            Scroll Down
+          </span>
+          <motion.svg
+            width="22" height="13" viewBox="0 0 14 8" fill="none" aria-hidden="true"
+            animate={{ y: [0, 8, 0] }}
+            transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
+          >
+            <path d="M1 1L7 7L13 1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+          </motion.svg>
+        </motion.button>
+      </div>
     </section>
   );
 };

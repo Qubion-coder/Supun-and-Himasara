@@ -42,7 +42,7 @@ export const Celebration: React.FC = () => {
             <div className="space-y-4 text-sm sm:text-base font-bold leading-relaxed font-sans uppercase tracking-wider flex flex-col items-center" style={{ color: "#9A5B65", textShadow: "0 0 20px rgba(255,255,255,1), 0 0 10px rgba(255,255,255,0.9)" }}>
               <p>Wednesday, 17th of March 2027</p>
               <p>From 8.30 AM to 4.30 PM</p>
-              <p>Golden Crown, Kandy</p>
+              <p>The Golden Crown Hotel Kandy</p>
               <p className="text-xs opacity-90 mb-4" style={{ textTransform: 'none', letterSpacing: 'normal', fontStyle: 'italic' }}>Poruwa – Crown Lounge &nbsp;·&nbsp; Reception – Crown Court Hall</p>
               <a 
                 href="https://www.google.com/maps/search/?api=1&query=Golden+Crown+Hotel+Kandy" 
