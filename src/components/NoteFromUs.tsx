@@ -3,7 +3,7 @@ import { motion } from 'motion/react';
 
 export const NoteFromUs: React.FC = () => {
   return (
-    <section aria-label="A note from us" id="note" className="relative py-24 sm:py-36 px-6 overflow-hidden bg-transparent text-[#9A5B65]">
+    <section aria-label="A note from us" id="note" className="relative py-24 sm:py-36 px-6 overflow-hidden bg-transparent text-[#9E7B22]">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px" style={{ background: "linear-gradient(90deg, transparent, rgba(160,160,160,0.35), transparent)" }} aria-hidden="true" />
       <div className="pointer-events-none absolute inset-x-0 top-0 h-28" style={{ background: "linear-gradient(180deg, rgba(160,160,160,0.05) 0%, transparent 100%)" }} aria-hidden="true" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px" style={{ background: "linear-gradient(90deg, transparent, rgba(160,160,160,0.25), transparent)" }} aria-hidden="true" />
@@ -23,7 +23,7 @@ export const NoteFromUs: React.FC = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <p className="font-serif text-3xl sm:text-4xl mb-3" style={{ color: "#C2828A" }}>A Note From Us</p>
+          <p className="font-serif text-3xl sm:text-4xl mb-3" style={{ color: "#B8942A" }}>A Note From Us</p>
           <div className="flex items-center justify-center gap-3" aria-hidden="true">
             <div className="h-px w-12 sm:w-16" style={{ background: "linear-gradient(90deg, transparent, #A0A0A0cc)" }} />
             <svg width="9" height="9" viewBox="0 0 9 9" fill="none">
@@ -42,21 +42,21 @@ export const NoteFromUs: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <div className="leading-none select-none mb-2" aria-hidden="true">
-              <span className="font-display font-bold" style={{ fontSize: "clamp(4rem, 14vw, 7rem)", color: "#C2828A", opacity: 0.7, lineHeight: 1 }}>“</span>
+              <span className="font-display font-bold" style={{ fontSize: "clamp(4rem, 14vw, 7rem)", color: "#B8942A", opacity: 0.7, lineHeight: 1 }}>“</span>
             </div>
-            <p className="font-display font-bold italic leading-[1.4] px-2 text-center" style={{ fontSize: "clamp(1.2rem, 3.5vw, 1.8rem)", color: "rgba(154,91,101, 0.9)", marginTop: "-1rem" }}>
-              <span className="block mt-4 mb-4 text-[#C2828A] uppercase tracking-wider font-sans text-sm md:text-base">
-                Mr. P.G.R. Samaraweera &amp; Mrs. Indra Samaraweera<br/>
+            <p className="font-display font-bold italic leading-[1.4] px-2 text-center" style={{ fontSize: "clamp(1.2rem, 3.5vw, 1.8rem)", color: "rgba(158,123,34, 0.9)", marginTop: "-1rem" }}>
+              <span className="block mt-4 mb-4 text-[#B8942A] uppercase tracking-wider font-sans text-sm md:text-base">
+                Mr. Emmanuel Appuhami &amp; Mrs. Sandamali Fernando<br/>
                 together with<br/>
-                Mr. A.A.G. Abeywardena &amp; (Late) Mrs. Anoma Pitawala Abeywardena
+                Late Mr. Lesley Fernando &amp; Mrs. Dilukshi Perera
               </span>
               <span className="uppercase tracking-wide font-sans text-xs md:text-sm leading-relaxed block mt-6 mb-6">
                 Request the honour of the presence of to celebrate the wedding of their children
               </span>
-              <span className="font-serif text-3xl md:text-5xl text-[#C2828A] block my-6">
-                Sanduni &amp; Helindu
+              <span className="font-serif text-3xl md:text-5xl text-[#B8942A] block my-6">
+                Supun &amp; Himasara
               </span>
-              <span className="uppercase tracking-wide font-sans text-xs md:text-sm leading-relaxed block mt-6 text-[#C2828A]">
+              <span className="uppercase tracking-wide font-sans text-xs md:text-sm leading-relaxed block mt-6 text-[#B8942A]">
                 Join us as we celebrate love, laughter and the beginning of a beautiful journey together
               </span>
             </p>
@@ -68,8 +68,8 @@ export const NoteFromUs: React.FC = () => {
                 </svg>
                 <div className="h-px w-12 sm:w-16" style={{ background: "linear-gradient(270deg, transparent, #A0A0A0cc)" }} />
               </div>
-              <p className="font-serif text-2xl sm:text-3xl" style={{ color: "#C2828A" }}>
-                Sanduni &amp; Helindu
+              <p className="font-serif text-2xl sm:text-3xl" style={{ color: "#B8942A" }}>
+                Supun &amp; Himasara
               </p>
             </div>
           </motion.div>

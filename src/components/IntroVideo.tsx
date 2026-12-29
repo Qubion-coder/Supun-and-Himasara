@@ -20,7 +20,7 @@ export const IntroVideo: React.FC<IntroVideoProps> = ({ onComplete }) => {
     <div className="fixed inset-0 z-[200] bg-white flex items-center justify-center overflow-hidden">
       <video
         ref={videoRef}
-        src="/intro_rosegold.mp4"
+        src="/generate_a_video_using_attach.mp4"
         className={`w-full h-full object-cover transition-opacity duration-1000 ${hasStarted ? 'opacity-100' : 'opacity-0'}`}
         playsInline
         onEnded={onComplete}
@@ -36,19 +36,19 @@ export const IntroVideo: React.FC<IntroVideoProps> = ({ onComplete }) => {
           >
             <div className="absolute inset-0 w-full h-full">
               <img 
-                src="/Rose-Gold Lotus Arch Elegance.png" 
+                src="/ChatGPT Image Aug 6, 2026, 05_51_32 PM.png" 
                 alt="Intro Background" 
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute inset-0 pointer-events-none opacity-20" style={{ background: "radial-gradient(circle at center, #B76E79 0%, transparent 70%)" }} />
+            <div className="absolute inset-0 pointer-events-none opacity-20" style={{ background: "radial-gradient(circle at center, #A68846 0%, transparent 70%)" }} />
             <div className="relative z-10 text-center flex flex-col items-center">
               <h1 className="flex flex-col items-center gap-2 sm:gap-3 mb-10 sm:mb-14">
                 <span className="text-sm sm:text-base md:text-lg tracking-[0.3em] sm:tracking-[0.4em] uppercase text-[#111111] mb-4 sm:mb-6 font-semibold">
                   The Wedding Invitation
                 </span>
                 <span className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-serif tracking-[0.15em] text-[#111111] uppercase drop-shadow-[0_2px_10px_rgba(255,255,255,0.4)]">
-                  SANDUNI
+                  SUPUN
                 </span>
                 <div className="flex items-center gap-3 opacity-90">
                   <div className="h-[1px] w-8 sm:w-16 bg-[#111111]/60"></div>
@@ -58,7 +58,7 @@ export const IntroVideo: React.FC<IntroVideoProps> = ({ onComplete }) => {
                   <div className="h-[1px] w-8 sm:w-16 bg-[#111111]/60"></div>
                 </div>
                 <span className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-serif tracking-[0.15em] text-[#111111] uppercase drop-shadow-[0_2px_10px_rgba(255,255,255,0.4)]">
-                  HELINDU
+                  HIMASARA
                 </span>
               </h1>
               <button

@@ -16,13 +16,13 @@ export const FloatingPetals: React.FC = () => {
   const [petals, setPetals] = useState<Petal[]>([]);
 
   useEffect(() => {
-    const colors = ['#FFFFFF', '#FFFDF8', '#FFF8F5'];
-    const newPetals = Array.from({ length: 12 }).map((_, i) => ({
+    const colors = ['#991B1B', '#B91C1C', '#DC2626', '#EF4444', '#7F1D1D'];
+    const newPetals = Array.from({ length: 8 }).map((_, i) => ({
       id: i,
       x: Math.random() * 100,
-      size: Math.random() * 15 + 20,
+      size: Math.random() * 15 + 15,
       rotation: Math.random() * 360,
-      duration: Math.random() * 15 + 20,
+      duration: Math.random() * 15 + 15,
       delay: Math.random() * 20,
       color: colors[Math.floor(Math.random() * colors.length)],
       drift: Math.random() * 40 - 20,
@@ -56,13 +56,16 @@ export const FloatingPetals: React.FC = () => {
             ease: "linear"
           }}
         >
-          <img
-            src="/White Jasmine Bloom on Transparency.png"
-            alt=""
+          <svg
             width={petal.size}
             height={petal.size}
-            style={{ width: petal.size, height: petal.size, objectFit: 'contain', filter: 'drop-shadow(0 0 4px rgba(183, 110, 121, 0.6))' }}
-          />
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            className="drop-shadow-sm"
+            style={{ filter: 'brightness(1.1) saturate(1.2) drop-shadow(0 0 10px rgba(153, 27, 27, 0.5))' }}
+          >
+            <path d="M12,2C12,2 10,6 10,10C10,14 12,22 12,22C12,22 14,14 14,10C14,6 12,2 12,2Z" />
+          </svg>
         </motion.div>
       ))}
     </div>
